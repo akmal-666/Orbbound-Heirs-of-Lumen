@@ -1,7 +1,7 @@
 # Game Design Document — Orbbound: Heirs of Lumen
 
 > Versi 0.2 · 19 Des 2026 · pasangan dari [PLAN.md](PLAN.md)
-> Konsep Nusantara (arsip, tidak dipakai): [GDD-nusantara.md](GDD-nusantara.md)
+> Konsep Nusantara: arsip, tidak dipakai dan tidak disimpan di repo ini.
 > **Asumsi** (bisa diubah): tema fantasi orisinal, combat action-lite + auto-target, level 1–30 untuk v1, 3 kelas.
 > Semua angka adalah nilai awal untuk balancing. Nanti dipindah ke `ReplicatedStorage/Shared/Config`.
 

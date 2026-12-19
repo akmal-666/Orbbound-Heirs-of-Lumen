@@ -35,7 +35,7 @@ MMORPG fantasi orisinal di Roblox, **mobile-first**: dimainkan nyaman dengan jem
 
 - **Kamera & kontrol:** kamera orang ketiga, joystick kiri, di kanan ada 1 tombol serang + 4 tombol skill + 1 tombol dodge. **Auto-target** ke musuh terdekat agar nyaman di layar sentuh.
 - **Combat:** action-lite (hit di-validasi server, cooldown skill, i-frame saat dodge). Tidak berbasis fisika rumit, jadi ringan di server.
-- **Kelas (v1):** 3 kelas: Warrior (melee), Ranger (jarak jauh), Mystic (sihir/heal). Tiap kelas punya 6 skill, 4 bisa dipasang.
+- **Kelas (v1):** 3 kelas: Vanguard (tank/melee), Ranger (jarak jauh), Mystic (sihir/support). Tiap kelas punya 5 skill aktif (4 bisa dipasang) + 1 Ultimate di Lv 25. Detail di GDD §3.
 - **Progresi:** level 1–30 di v1, stat (HP/ATK/DEF/SPD/CRIT), gear dengan rarity (Common → Legendary), upgrade/enhance gear.
 - **Loop harian:** quest utama + quest harian, berburu monster di zona, dungeon party (2–4 orang), world boss terjadwal.
 - **Sosial:** party, clan (dibuat dengan Gold) + **Clan War** 5v5/10v10 antar pemain sungguhan (stat sesuai gear masing-masing), chat, leaderboard pemain & clan.
@@ -160,7 +160,7 @@ StarterGui/      → HUD, Inventory, Quest, Shop (responsive)
 ### Fase 1 — Vertical slice (±4–6 minggu)
 - [ ] DataService (save/load, session lock)
 - [ ] Gerak + kamera + kontrol sentuh (Input Action System)
-- [ ] Combat: 1 kelas (Warrior), serangan dasar + 4 skill + dodge, server authority
+- [ ] Combat: 1 kelas (Vanguard), serangan dasar + 4 skill + dodge, server authority
 - [ ] 3 jenis mob + 1 mini boss, spawn & AI sederhana
 - [ ] Level/exp, inventory, equip gear, drop loot
 - [ ] 5 quest, HUD mobile (HP bar, skill bar, minimap sederhana)
@@ -228,7 +228,7 @@ StarterGui/      → HUD, Inventory, Quest, Shop (responsive)
 ### Keputusan (19 Des 2026)
 | # | Topik | Keputusan |
 |---|---|---|
-| 1 | Tema | **Fantasi (dunia Lumareth, [GDD.md](GDD.md))** ✅. Konsep Nusantara ([GDD-nusantara.md](GDD-nusantara.md)) disimpan sebagai arsip |
+| 1 | Tema | **Fantasi (dunia Lumareth, [GDD.md](GDD.md))** ✅. Konsep Nusantara hanya arsip dan tidak disimpan di repo ini |
 | 2 | Gaya combat | **Action-lite + auto-target** ✅ |
 | 3 | Tim | **Sendiri + AI** ✅. Aset 3D memakai generator Roblox, Creator Store, dan aset bebas lisensi; scope dijaga ketat |
 | 4 | Target pemain | **13+** ✅. Isi kuesioner Maturity & Compliance di Creator Hub (kemungkinan label Mild/Moderate karena kekerasan fantasi & makhluk mistis). UI dua bahasa: Indonesia + Inggris |
