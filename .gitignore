@@ -1,0 +1,22 @@
+# Pengaturan lokal Claude Code (jangan di-commit)
+.claude/settings.local.json
+
+# Roblox Studio
+*.rbxl.lock
+*.rbxlx.lock
+sourcemap.json
+
+# Sistem operasi / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Rahasia
+.env
+.env.*
